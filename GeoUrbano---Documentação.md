@@ -1,4 +1,4 @@
-# GeoUrbano
+# Modelo de Dados do GeoUrbano
 
 Esta documentação tem o objetivo de padronizar o modelo lógico das camadas utilizadas na Automatização de Plantas Topográficas e Memoriais Descritivos no QGIS em projetos de Loteamento e [Reurb](https://geoone.com.br/o-que-e-reurb/) dos cursos da [GeoOne](https://geoone.com.br/).
 <p>As camadas e atributos básicos para a automatização no QGIS são: Edificação, Lote, Quadra, Setor e Arruamento.</p>
