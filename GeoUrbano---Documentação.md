@@ -1,7 +1,7 @@
 # GeoUrbano
 
-Esta documentação tem o objetivo de padronizar o modelo lógico das camadas utilizadas na Automatização de Plantas Topográficas e Memoriais Descritivos no QGIS em projetos de Loteamento e [Reurb](https://geoone.com.br/o-que-e-reurb/)dos cursos da [GeoOne](https://geoone.com.br/).
-As camadas e atributos básicos para automatização são: Edificação, Lote, Quadra, Setor e Arruamento.
+Esta documentação tem o objetivo de padronizar o modelo lógico das camadas utilizadas na Automatização de Plantas Topográficas e Memoriais Descritivos no QGIS em projetos de Loteamento e [Reurb](https://geoone.com.br/o-que-e-reurb/) dos cursos da [GeoOne](https://geoone.com.br/).
+<p>As camadas e atributos básicos para a automatização no QGIS são: Edificação, Lote, Quadra, Setor e Arruamento.</p>
 
 ## Camadas
 ### Edificação 
@@ -1119,7 +1119,20 @@ do arruamento</span><span
 
 
 ## Conheça nossa Metodologia Completa com Mentorias ao vivo
-[Curso de Automatização de Plantas e Memoriais Descritivos no QGIS com 3 cliques](https://pay.hotmart.com/P51446268E?checkoutMode=10)
+<div align="center"><a target="_blank" rel="noopener noreferrer" href="https://pay.hotmart.com/P51446268E?checkoutMode=10">
+          <img title="Automatização  no QGIS com 3 cliques" style="border: 0px solid ; width: 200px; " alt="QGIS"
+           src="https://user-images.githubusercontent.com/88212377/184880595-b14f0660-66e1-4796-90cf-3dc3ceb13281.png">
+           </a></div>
+
+<div align="center">
+<p class="MsoNormal"><b><span
+ style="font-size: 12pt; line-height: 107%;"><a
+ href="https://pay.hotmart.com/P51446268E?checkoutMode=10">Curso
+de
+Automatiza&ccedil;&atilde;o de Plantas e Memoriais Descritivos
+no QGIS com 3 cliques</a><o:p></o:p></span></b></p>
+
+</div>
 
 ## Conheça também:
 [Georreferenciamento de Imóveis Rurais com o plugin GeoINCRA no QGIS](https://pay.hotmart.com/X69158193B?checkoutMode=10)
